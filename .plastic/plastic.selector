@@ -1,0 +1,4 @@
+repository "RPG@tj_wechat_os_qy05iksv2psdfiknashoq5azg@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
